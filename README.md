@@ -444,9 +444,6 @@ rate-limiting-system/
 - Support dynamic policy updates
 - Implement policy versioning
 
-## License
-
-MIT
 
 ## Contributing
 
